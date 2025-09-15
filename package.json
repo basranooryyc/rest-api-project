@@ -1,0 +1,20 @@
+{
+  "name": "rest-api-project",
+  "version": "1.0.0",
+  "description": "A simple REST API using Node.js, Express, and Firebase",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.2",
+    "firebase": "^12.2.1"
+  }
+}
